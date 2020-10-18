@@ -21,3 +21,11 @@ API blocks:
    domain?: string,
 }
 ```
+
+## user
+```
+{
+   id: string,
+   email: string
+}
+```
