@@ -14,11 +14,7 @@ API blocks:
 {
    token: string,
    expiry: number,
-   createdTime: number,
-   cookiePath: string,
-   cookieSecure: boolean,
-   sameSite: "none" | "lax" | "strict"
-   domain?: string,
+   createdTime: number
 }
 ```
 
