@@ -23,6 +23,6 @@ API blocks:
 {
    id: string,
    email: string,
-   timeJoined: number
+   timeJoined: number // this is only in CDI >= 2.5
 }
 ```
