@@ -22,6 +22,7 @@ API blocks:
 ```
 {
    id: string,
-   email: string
+   email: string,
+   timeJoined: number
 }
 ```
