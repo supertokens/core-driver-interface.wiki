@@ -26,3 +26,19 @@ API blocks:
    timeJoined: number // this is only in CDI >= 2.5
 }
 ```
+
+## third party user
+```
+{
+   id: string,
+   timeJoined: number,
+   thirdParty: {
+      id: string,
+      userId: string,
+      email?: {
+         id: string,
+         isVerified: boolean
+      }
+   }[]
+}
+```
