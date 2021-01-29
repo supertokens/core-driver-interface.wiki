@@ -35,10 +35,7 @@ API blocks:
    thirdParty: {
       id: string,
       userId: string,
-      email?: {
-         id: string,
-         isVerified: boolean
-      }
+      email?: string
    }
 }
 ```
