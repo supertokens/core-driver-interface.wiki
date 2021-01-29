@@ -39,6 +39,6 @@ API blocks:
          id: string,
          isVerified: boolean
       }
-   }[]
+   }
 }
 ```
