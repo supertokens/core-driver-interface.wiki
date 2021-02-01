@@ -35,7 +35,7 @@ API blocks:
    thirdParty: {
       id: string,
       userId: string,
-      email?: string
+      email: string
    }
 }
 ```
