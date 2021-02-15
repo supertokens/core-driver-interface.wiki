@@ -32,10 +32,10 @@ API blocks:
 {
    id: string,
    timeJoined: number,
+   email: string,
    thirdParty: {
       id: string,
-      userId: string,
-      email: string
+      userId: string
    }
 }
 ```
