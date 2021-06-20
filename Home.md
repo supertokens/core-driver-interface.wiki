@@ -39,16 +39,3 @@ API blocks:
    }
 }
 ```
-
-## third party email password user
-```
-{
-   id: string,
-   timeJoined: number,
-   email: string,
-   thirdParty?: {
-      id: string,
-      userId: string
-   }
-}
-```
