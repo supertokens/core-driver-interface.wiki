@@ -18,7 +18,7 @@ API blocks:
 }
 ```
 
-## user
+## EmailPassword user
 ```
 {
    id: string,
@@ -27,7 +27,7 @@ API blocks:
 }
 ```
 
-## third party user
+## ThirdParty user
 ```
 {
    id: string,
@@ -40,7 +40,7 @@ API blocks:
 }
 ```
 
-## third party email password user
+## ThirdPartyEmailPassword user
 ```
 {
    id: string,
