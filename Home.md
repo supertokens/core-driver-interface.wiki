@@ -52,3 +52,27 @@ API blocks:
    }
 }
 ```
+
+## Passwordless user
+```
+{
+   id: string,
+   timeJoined: number,
+   email?: string,
+   phoneNumner?: string
+}
+```
+
+## ThirdPartyPasswordless user
+```
+{
+   id: string,
+   timeJoined: number,
+   email?: string,
+   phoneNumner?: string
+   thirdParty?: {
+      id: string,
+      userId: string
+   }
+}
+```
